@@ -1,0 +1,4 @@
+- insert:
+    - id: permission-whitelist
+      name: '@local/dsh-permission-whitelist'
+      config: {}

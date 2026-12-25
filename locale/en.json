@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permission whitelist",
+    "description": "Pre-approve permission requests by tool and condition. Matching approvals are granted automatically and remain logged; every other request still asks you. Matching rules skip confirmations, and overly broad rules can widen the agent's access. Disabling the master switch or the plugin stops automatic grants. Open Permission whitelist in the left sidebar to review recent requests and manage rules."
+  }
+}

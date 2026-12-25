@@ -1,0 +1,62 @@
+{
+  "name": "@local/dsh-permission-whitelist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pre-approved permission whitelist for DeepSeek Harness",
+  "license": "MIT",
+  "author": "CRYUIW",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CRYUIW/dsh-permission-whitelist.git"
+  },
+  "homepage": "https://github.com/CRYUIW/dsh-permission-whitelist#readme",
+  "bugs": {
+    "url": "https://github.com/CRYUIW/dsh-permission-whitelist/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "permission",
+    "whitelist",
+    "approval"
+  ],
+  "scripts": {
+    "test": "node test/core.test.mjs && node test/host.test.mjs && node test/client-static.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LEGAL.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
